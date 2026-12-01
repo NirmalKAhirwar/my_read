@@ -11,7 +11,9 @@ reproducible offline evaluation.
 - **Backend** — FastAPI + Pydantic, compact precomputed model artifacts
 - **Frontend** — React 19 + TypeScript + Vite, no UI framework
 - **Analysis** — executed Jupyter notebook with EDA, charts and evaluation
-- **Deployment** — Vercel (single FastAPI function, frontend promoted to CDN)
+- **Deployment** — Vercel (single FastAPI function serving the API and SPA)
+
+**Live:** <https://my-read-smoky.vercel.app>
 
 ## One command
 
@@ -223,8 +225,13 @@ The repository is configured for Vercel's first-class FastAPI support:
 - `buildCommand` installs and builds the frontend into `frontend/dist`.
 - `app.frontend("/", directory="frontend/dist", fallback="index.html")` serves
   the SPA, with API routes taking priority.
-- `models/**` and `backend/**` are included in the function bundle;
-  `datasets/` is excluded to keep the deployment small.
+- `models/**`, `backend/**` and the built `frontend/dist/**` are included in
+  the function bundle; `datasets/`, `reports/`, `scripts/` and `tests/` are
+  excluded to keep the deployment small.
+- The project is connected to `NirmalKAhirwar/my_read`, so pushes to `master`
+  deploy automatically.
+
+Production: <https://my-read-smoky.vercel.app>
 
 ```bash
 npm i -g vercel
