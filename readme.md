@@ -213,8 +213,21 @@ recommendations and the evaluation above. Every figure is saved under
 │   ├── build_notebook.py       # notebook source generator
 │   └── dev.sh                  # backend + frontend dev runner
 ├── reports/                    # notebook figures, tables, evaluation
+├── presentation/               # 15-slide deck (Markdown + PPTX)
 ├── tests/                      # API + recommender tests
 └── books_recommender_system_using_Collaborative_filtering.ipynb
+```
+
+## Presentation
+
+A 15-slide walkthrough of the approach lives in `presentation/`:
+
+- `myread-15-slides.md` — editable [Marp](https://marp.app) deck
+- `myread-15-slides.pptx` — the same deck exported to PowerPoint
+
+```bash
+npx @marp-team/marp-cli@latest presentation/myread-15-slides.md \
+  --pptx -o presentation/myread-15-slides.pptx
 ```
 
 ## Deployment
