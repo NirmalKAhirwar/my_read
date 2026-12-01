@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-01T16:48:30+00:00",
+  "seed": 42,
+  "protocol": "Leave-one-out over the 706x811 modeled matrix: one positive explicit rating per reader is held out, item-item cosine similarity is rebuilt from the remaining ratings, and the held-out book is ranked against books the reader has not rated. Baseline: most-rated training books.",
+  "readers": 644,
+  "modeled_books": 706,
+  "modeled_users": 811,
+  "metrics": [
+    {
+      "k": 5,
+      "readers": 644,
+      "cf_hit_rate": 0.085404,
+      "popularity_hit_rate": 0.049689,
+      "cf_precision": 0.017081,
+      "popularity_precision": 0.009938,
+      "cf_mrr_at_10": 0.051692,
+      "popularity_mrr_at_10": 0.027772,
+      "cf_coverage": 0.556657,
+      "popularity_coverage": 0.022663
+    },
+    {
+      "k": 10,
+      "readers": 644,
+      "cf_hit_rate": 0.107143,
+      "popularity_hit_rate": 0.074534,
+      "cf_precision": 0.010714,
+      "popularity_precision": 0.007453,
+      "cf_mrr_at_10": 0.051692,
+      "popularity_mrr_at_10": 0.027772,
+      "cf_coverage": 0.713881,
+      "popularity_coverage": 0.041076
+    }
+  ],
+  "notes": [
+    "Book/user sets are selected using the full dataset (mild selection leakage).",
+    "The positive-profile evaluation measures ranking quality, not online engagement.",
+    "Coverage is reported over the modeled catalog, not all 271,360 books."
+  ]
+}

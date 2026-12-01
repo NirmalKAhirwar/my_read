@@ -1,0 +1,18 @@
+.git/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Data is not needed at runtime; models/ is prebuilt and committed.
+datasets/
+scripts/
+tests/
+reports/
+
+# Frontend build inputs are uploaded, but not dependencies or stale output.
+frontend/node_modules/
+frontend/dist/
+frontend/src/test/
+
+*.ipynb
